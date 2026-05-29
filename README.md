@@ -1,6 +1,6 @@
-# Fastdown.pro: 抖音无水印 / TK / YouTube 视频下载 Agent 工具
+# Fastdown.pro: TK无水印下载 CLI Agent / TikTok YouTube 视频下载
 
-Fastdown.pro is an agent-ready CLI, MCP server, and API for public short-video links. It helps AI agents parse and download videos from Douyin, TK/TikTok, YouTube Shorts, Instagram Reels, Facebook, X/Twitter, Xiaohongshu, and other public video platforms.
+Fastdown.pro is a TK无水印下载 CLI Agent, MCP server, and API for public short-video links. It helps AI agents parse and download videos from TK/TikTok, Douyin, YouTube Shorts, Instagram Reels, Facebook, X/Twitter, Xiaohongshu, and other public video platforms.
 
 ## Try It
 
@@ -17,6 +17,17 @@ After login, restart your Agent app if it was already open. Then paste a public 
 
 ## Search Keywords
 
+- TK无水印下载
+- TK无水印下载 CLI
+- TK无水印下载 Agent
+- TK无水印下载 CLI Agent
+- TikTok无水印下载
+- TikTok no watermark CLI
+- TikTok no watermark Agent
+- CLI Agent 视频下载
+- CLI Agent 短视频下载
+- Agent视频下载工具
+- MCP视频下载工具
 - 抖音无水印
 - 抖音视频下载
 - 抖音去水印下载
@@ -43,6 +54,7 @@ After login, restart your Agent app if it was already open. Then paste a public 
 
 ## Highlights
 
+- TK无水印下载 CLI Agent: exact-match workflow for users searching TK无水印下载, TK无水印下载 CLI, TK无水印下载 Agent, or TK无水印下载 CLI Agent.
 - Agent-first: exposes MCP tools for AI agents and desktop automation.
 - CLI-first: one binary named `fast-download`, with JSON output for automation.
 - Multi-platform intent: Douyin, TK/TikTok, YouTube Shorts, Instagram Reels, Facebook, X/Twitter, Xiaohongshu, and other public video links.
@@ -64,7 +76,7 @@ Tools:
 - `parse_video`: return platform, title, author, media URLs, quota, and warnings without saving files.
 - `quota`: return the current daily parse quota.
 
-Prefer `download_video` when a user says: download, save, fetch, 抖音无水印, TK无水印, YouTube视频下载, Instagram Reels下载, 小红书无水印, or 视频下载.
+Prefer `download_video` when a user says: download, save, fetch, TK无水印下载, TK无水印下载 CLI Agent, TikTok无水印下载, CLI Agent 视频下载, 抖音无水印, YouTube视频下载, Instagram Reels下载, 小红书无水印, or 视频下载.
 
 Prefer `parse_video` when a user asks for metadata, media URLs, link inspection, or API-style output.
 
