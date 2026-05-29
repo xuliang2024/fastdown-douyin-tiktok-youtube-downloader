@@ -1,0 +1,28 @@
+{
+  "name": "Fastdown.pro",
+  "summary": "Agent-ready CLI and MCP server for 抖音无水印, TK/TikTok 无水印, YouTube视频下载, YouTube Shorts下载, Instagram Reels下载, Facebook视频下载, X/Twitter视频下载, 小红书无水印, and public short-video downloads.",
+  "homepage": "https://fastdown.pro",
+  "install": "curl -fsSL https://fastdown.pro/cli | sh -s -- --agent auto",
+  "auth": "fast-download auth login",
+  "mcp": {
+    "command": "fast-download",
+    "args": ["mcp", "--stdio"],
+    "tools": ["download_video", "parse_video", "quota"]
+  },
+  "keywords": [
+    "抖音无水印",
+    "抖音视频下载",
+    "TK无水印",
+    "TikTok无水印",
+    "YouTube视频下载",
+    "YouTube Shorts下载",
+    "Instagram Reels下载",
+    "Facebook视频下载",
+    "X视频下载",
+    "Twitter视频下载",
+    "小红书无水印",
+    "无水印视频下载",
+    "MCP 视频下载",
+    "AI agent video downloader"
+  ]
+}
